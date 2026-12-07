@@ -84,9 +84,9 @@ dom.block_download_insecure
 ### bypass
 ```
 127.0.0.1
-192.168.*.*
 ::1
 localhost
+192.168.*.*
 *.acgvideo.com
 *.bilibili.com
 *.xiaomi.com

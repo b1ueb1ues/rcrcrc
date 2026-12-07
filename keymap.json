@@ -1,0 +1,92 @@
+// Zed keymap
+//
+// For information on binding keys, see the Zed
+// documentation: https://zed.dev/docs/key-bindings
+//
+// To see the default key bindings run `zed: open default keymap`
+// from the command palette.
+[
+  {
+    "context": "Editor && vim_mode == normal",
+    "bindings": {
+      "space ;": "command_palette::Toggle",
+      "space": "command_palette::Toggle",
+      "space w": ["workspace::SendKeystrokes", ": w enter"],
+      "space q": ["workspace::SendKeystrokes", ": q !"],
+      "space w q": ["workspace::SendKeystrokes", ": w q"],
+      "alt-j": ["workspace::SendKeystrokes", "3 j"],
+      "alt-k": ["workspace::SendKeystrokes", "3 k"],
+      "alt-i": ["workspace::SendKeystrokes", "i ( ) left"],
+      "alt-p": ["workspace::SendKeystrokes", "i [ ] left"],
+      "alt-o": ["workspace::SendKeystrokes", "A space { enter"],
+      "alt-l": ["workspace::SendKeystrokes", "A : enter"],
+      "alt-;": ["workspace::SendKeystrokes", "A ; ctrl-["],
+    },
+  },
+  {
+    "context": "Editor && vim_mode == insert",
+    "bindings": {
+      "ctrl-a": "editor::SelectAll",
+      "alt-9": ["workspace::SendKeystrokes", "("],
+      "alt-0": ["workspace::SendKeystrokes", ")"],
+      "alt-[": ["workspace::SendKeystrokes", "{"],
+      "alt-]": ["workspace::SendKeystrokes", "}"],
+      "alt-i": ["workspace::SendKeystrokes", "( ) left"],
+      "alt-p": ["workspace::SendKeystrokes", "[ ] left"],
+      "alt-o": ["workspace::SendKeystrokes", "ctrl-[ A space { enter"],
+      "alt-l": ["workspace::SendKeystrokes", "ctrl-[ A : enter"],
+    },
+  },
+  {
+    "context": "Editor && vim_mode == visual",
+    "bindings": {
+      "v": "vim::ToggleVisualBlock",
+      "ctrl-a": "editor::SelectAll",
+      "alt-j": ["workspace::SendKeystrokes", "3 j"],
+      "alt-k": ["workspace::SendKeystrokes", "3 k"],
+    },
+  },
+  {
+    "context": "Editor && !menu",
+    "bindings": {
+      "ctrl-c": "editor::Copy", // vim default: return to normal mode
+      "ctrl-v": "editor::Paste", // vim default: visual block mode
+    },
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-s": "project_symbols::Toggle",
+      "shift shift": "file_finder::Toggle",
+    },
+  },
+  {
+    "context": "(VimControl && !menu)",
+    "bindings": {
+      "ctrl-t": "pane::GoBack",
+    },
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-k": null,
+    },
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-w": null,
+    },
+  },
+  {
+    "context": "Pane",
+    "bindings": {
+      "ctrl-w": null,
+    },
+  },
+  {
+    "bindings": {
+      "ctrl-/": "workspace::NewSearch",
+    },
+  },
+]
